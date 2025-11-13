@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #050A14;
+  --foreground: #FFFFFF;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glow-text {
+    text-shadow: 0 0 20px rgba(77, 208, 225, 0.5);
+  }
+
+  .grid-background {
+    background-image:
+      linear-gradient(rgba(77, 208, 225, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(77, 208, 225, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: -1px -1px;
+  }
+
+  .gradient-mask {
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+  }
+
+  .hero-gradient {
+    background: radial-gradient(ellipse at center top, rgba(77, 208, 225, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at center bottom, rgba(30, 58, 95, 0.2) 0%, transparent 50%);
+  }
+}

@@ -22,9 +22,6 @@ export default function Home() {
             /Users/jfs/projects/Merlin/website/public/merlin-owl.jpg
           */}
           <div className="relative w-96 h-96 mx-auto animate-float">
-
-            {
-            
             <Image
               src="/merlin-owl.jpg"
               alt="Merlin - Agentic AI for Distribution"
@@ -33,7 +30,6 @@ export default function Home() {
               className="object-contain"
               priority
             />
-           }
           </div>
         </div>
 

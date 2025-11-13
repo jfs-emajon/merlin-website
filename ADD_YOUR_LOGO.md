@@ -2,20 +2,20 @@
 
 ## Quick Steps:
 
-1. **Export your owl logo from your presentation:**
-   - Save as PNG or SVG format
-   - Recommended size: at least 400x400 pixels
-   - Name it: `owl-logo.png` (or `owl-logo.svg`)
+1. **Save your owl logo image:**
+   - Save the image as: `merlin-owl.jpg`
+   - Or as PNG: `merlin-owl.png`
+   - The image with MERLIN text already included works perfectly
 
 2. **Add the image to your website:**
-   - Place the file in: `/public/images/owl-logo.png`
-   - The full path would be: `/Users/jfs/projects/Merlin/website/public/images/owl-logo.png`
+   - Place the file in: `/public/merlin-owl.jpg`
+   - The full path would be: `/Users/jfs/projects/Merlin/website/public/merlin-owl.jpg`
 
 3. **Update the code:**
    - Open `/app/page.tsx`
-   - Find lines 19-31
-   - Remove the emoji placeholder div (lines 27-31)
-   - Uncomment the image tag (lines 20-24)
+   - Find lines 25-31 (the placeholder div)
+   - Delete the placeholder div
+   - Uncomment lines 34-42 (the Image component)
 
 The code to uncomment looks like this:
 ```jsx

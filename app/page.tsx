@@ -22,16 +22,9 @@ export default function Home() {
             /Users/jfs/projects/Merlin/website/public/merlin-owl.jpg
           */}
           <div className="relative w-96 h-96 mx-auto animate-float">
-            {/* Temporary placeholder - Replace with your actual image */}
-            <div className="w-full h-full bg-gradient-to-b from-[#1a2b3d] to-[#0A1628] rounded-lg flex items-center justify-center">
-              <div className="text-center">
-                <div className="text-8xl mb-4">🦉</div>
-                <p className="text-merlin-amber text-sm">Add merlin-owl.jpg to /public</p>
-              </div>
-            </div>
 
-            {/* Uncomment this when you add your image: */}
-            {/*
+            {
+            
             <Image
               src="/merlin-owl.jpg"
               alt="Merlin - Agentic AI for Distribution"
@@ -40,7 +33,7 @@ export default function Home() {
               className="object-contain"
               priority
             />
-            */}
+           }
           </div>
         </div>
 
